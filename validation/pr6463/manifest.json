@@ -1,0 +1,16 @@
+{
+  "baseCommit": "03a1d46b8c003a4c72168b0637cd827835d58b13",
+  "patchHead": "42d14deace8ecc54160d5978204f6c8ab36f0a38",
+  "flavor": "candidate",
+  "buildLabel": "03a1d46b8c00-pr6463-42d14deace8e",
+  "node": "v22.23.5",
+  "esbuild": "0.27.7",
+  "configSha256": "ec60b2ac787aa43d0e3106bfc454867f0f4ef957a5463ef1669d545cffa7086b",
+  "entrySha256": "5cd819d29cb8aa13274f2fc8fed34672c7cff3343238682efaedc3ce6df2f3cb",
+  "build": "node build-remote.mjs; standalone CLI only; cached kernel/pi-subagents dist reused unchanged; no install",
+  "runtimeExternals": [
+    "jimp (optional image path)",
+    "mysql2 (optional SQL storage)",
+    "zod (unused in this test)"
+  ]
+}
